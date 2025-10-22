@@ -1,0 +1,15 @@
+/home/beth-waceke-kimani/MyFirstCSharpApp/bin/Debug/net8.0/MyFirstCSharpApp
+/home/beth-waceke-kimani/MyFirstCSharpApp/bin/Debug/net8.0/MyFirstCSharpApp.deps.json
+/home/beth-waceke-kimani/MyFirstCSharpApp/bin/Debug/net8.0/MyFirstCSharpApp.runtimeconfig.json
+/home/beth-waceke-kimani/MyFirstCSharpApp/bin/Debug/net8.0/MyFirstCSharpApp.dll
+/home/beth-waceke-kimani/MyFirstCSharpApp/bin/Debug/net8.0/MyFirstCSharpApp.pdb
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/MyFirstCSharpApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/MyFirstCSharpApp.AssemblyInfoInputs.cache
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/MyFirstCSharpApp.AssemblyInfo.cs
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/MyFirstCSharpApp.csproj.CoreCompileInputs.cache
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/MyFirstCSharpApp.sourcelink.json
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/MyFirstCSharpApp.dll
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/refint/MyFirstCSharpApp.dll
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/MyFirstCSharpApp.pdb
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/MyFirstCSharpApp.genruntimeconfig.cache
+/home/beth-waceke-kimani/MyFirstCSharpApp/obj/Debug/net8.0/ref/MyFirstCSharpApp.dll
